@@ -1,0 +1,137 @@
+﻿produk_pemicu,produk_ditawarkan,confidence,lift,struk_pemicu_tanpa_pelengkap,cm_unit_pelengkap,stability_score_pasangan,aksi_pasangan
+"Kue Lumpur, Pandan","Kue Lumpur, Ubi Kuning",0.4094488188976378,2.929365446966188,150,2969.3552380952383,0.8181818181818182,Cross-selling tanpa diskon; evaluasi margin
+"Kue Lumpur, Ubi Kuning","Kue Lumpur, Pandan",0.38235294117647056,2.929365446966188,168,2958.072708113804,0.8181818181818182,Cross-selling tanpa diskon; evaluasi margin
+Apem Gula Merah,Kue Apem Pandan,0.45384615384615384,1.9802345636426353,71,2934.1429463171035,0.5454545454545454,Kandidat bundling rutin dan cross-selling
+Kue Apem Pandan,Apem Gula Merah,0.13228699551569506,1.9802345636426353,387,3121.590909090909,0.5454545454545454,Kandidat bundling rutin dan cross-selling
+Kue Ku,"Kue Lumpur, Ubi Kuning",0.3274336283185841,2.342595002602811,76,2969.3552380952383,0.5454545454545454,Cross-selling tanpa diskon; evaluasi margin
+"Kue Lumpur, Ubi Kuning",Kue Ku,0.13602941176470587,2.342595002602811,235,2917.2034482758622,0.5454545454545454,Cross-selling tanpa diskon; evaluasi margin
+Kue Ku,"Kue Lumpur, Pandan",0.24778761061946902,1.898404292383806,85,2958.072708113804,0.5454545454545454,Cross-selling tanpa diskon; evaluasi margin
+"Kue Lumpur, Pandan",Kue Ku,0.11023622047244094,1.898404292383806,226,2917.2034482758622,0.5454545454545454,Cross-selling tanpa diskon; evaluasi margin
+"Arem-Arem, Ayam",Martabak Telur Tahu,0.18872549019607843,1.8548474945533768,331,2491.659272404614,0.5454545454545454,Cross-selling tanpa diskon; evaluasi margin
+Martabak Telur Tahu,"Arem-Arem, Ayam",0.3888888888888889,1.8548474945533768,121,2991.423276501112,0.5454545454545454,Cross-selling tanpa diskon; evaluasi margin
+Pie Buah,Soes Buah,0.3939393939393939,3.3771192097183285,60,3262.7627494456765,0.45454545454545453,Uji pada periode tertentu; periksa pola waktu
+Soes Buah,Pie Buah,0.17180616740088106,3.3771192097183285,188,3256.2903225806454,0.45454545454545453,Uji pada periode tertentu; periksa pola waktu
+Banana Cake Chocochip Small,"Sosis Solo, Large (L)",0.31221719457013575,1.534279446044152,152,2958.2752372735117,0.45454545454545453,Uji pada periode tertentu; periksa pola waktu
+"Sosis Solo, Large (L)",Banana Cake Chocochip Small,0.17424242424242425,1.534279446044152,327,3449.6677042801557,0.45454545454545453,Uji pada periode tertentu; periksa pola waktu
+Banana Cake Chocochip Small,Kue Apem Pandan,0.3438914027149321,1.5004768378548383,145,2934.1429463171035,0.45454545454545453,Uji pada periode tertentu; periksa pola waktu
+Kue Apem Pandan,Banana Cake Chocochip Small,0.17040358744394618,1.5004768378548383,370,3449.6677042801557,0.45454545454545453,Uji pada periode tertentu; periksa pola waktu
+"Lemper Ayam, Reguler",Soes Buah,0.18106995884773663,1.5522561229854426,199,3262.7627494456765,0.45454545454545453,Uji pada periode tertentu; periksa pola waktu
+Soes Buah,"Lemper Ayam, Reguler",0.19383259911894274,1.5522561229854426,183,2986.5128543177325,0.45454545454545453,Uji pada periode tertentu; periksa pola waktu
+Bolu Ketan Hitam (Small),"Kue Lumpur, Pandan",0.19631901840490798,1.5040819284092557,131,2958.072708113804,0.45454545454545453,Uji pada periode tertentu; periksa pola waktu
+"Kue Lumpur, Pandan",Bolu Ketan Hitam (Small),0.12598425196850394,1.5040819284092557,222,3266.5327669902913,0.45454545454545453,Uji pada periode tertentu; periksa pola waktu
+"Lemper Ayam, Reguler","Pastel, Istimewa",0.16872427983539096,1.578545425767648,202,2982.655452436195,0.45454545454545453,Uji pada periode tertentu; periksa pola waktu
+"Pastel, Istimewa","Lemper Ayam, Reguler",0.1971153846153846,1.578545425767648,167,2986.5128543177325,0.45454545454545453,Uji pada periode tertentu; periksa pola waktu
+Kue Lapis Sagu/Pepe,"Kue Lumpur, Ubi Kuning",0.2675438596491228,1.9141189370485037,167,2969.3552380952383,0.45454545454545453,Prioritas rendah
+"Kue Lumpur, Ubi Kuning",Kue Lapis Sagu/Pepe,0.22426470588235295,1.9141189370485037,211,2986.663971248877,0.45454545454545453,Prioritas rendah
+"Risoles, Mayo Smoked Beed Cheese","Risoles, Ragout Ayam Creamy",0.07214765100671142,1.8233679072605247,553,2969.7732997481107,0.45454545454545453,Prioritas rendah
+"Risoles, Ragout Ayam Creamy","Risoles, Mayo Smoked Beed Cheese",0.5584415584415584,1.8233679072605247,34,2961.3791143028125,0.45454545454545453,Prioritas rendah
+Kue Apem Pandan,Kue Lapis Sagu/Pepe,0.18385650224215247,1.5692313744001258,364,2986.663971248877,0.45454545454545453,Prioritas rendah
+Kue Lapis Sagu/Pepe,Kue Apem Pandan,0.35964912280701755,1.5692313744001258,146,2934.1429463171035,0.45454545454545453,Prioritas rendah
+Panada,"Pastel, Istimewa",0.16809116809116809,1.5726221783914092,292,2982.655452436195,0.45454545454545453,Prioritas rendah
+"Pastel, Istimewa",Panada,0.28365384615384615,1.5726221783914092,149,2930.592149035263,0.45454545454545453,Prioritas rendah
+"Bolu Karamel, Reguler/Potongan",Kue Apem Pandan,0.3819444444444444,1.66651096163428,89,2934.1429463171035,0.45454545454545453,Prioritas rendah
+Kue Apem Pandan,"Bolu Karamel, Reguler/Potongan",0.12331838565022421,1.66651096163428,391,2880.5607028753993,0.45454545454545453,Prioritas rendah
+"Lemper Ayam, Reguler",Lumpur Surga,0.1440329218106996,1.7409196636249777,208,5050.355731225296,0.36363636363636365,Uji pada periode tertentu; periksa pola waktu
+Lumpur Surga,"Lemper Ayam, Reguler",0.21739130434782608,1.7409196636249777,126,2986.5128543177325,0.36363636363636365,Uji pada periode tertentu; periksa pola waktu
+Bolu Ketan Hitam (Small),Bolu Ketan Pandan,0.12883435582822086,2.2384969325153374,142,3025.144927536232,0.36363636363636365,Uji pada periode tertentu; periksa pola waktu
+Bolu Ketan Pandan,Bolu Ketan Hitam (Small),0.1875,2.2384969325153374,91,3266.5327669902913,0.36363636363636365,Uji pada periode tertentu; periksa pola waktu
+Bolu Ketan Hitam (Small),"Kue Lumpur, Ubi Kuning",0.22085889570552147,1.5801154817755323,127,2969.3552380952383,0.36363636363636365,Uji pada periode tertentu; periksa pola waktu
+"Kue Lumpur, Ubi Kuning",Bolu Ketan Hitam (Small),0.1323529411764706,1.5801154817755323,236,3266.5327669902913,0.36363636363636365,Uji pada periode tertentu; periksa pola waktu
+"Soft Pudding, Bubble Gum","Soft Pudding, Strawberry",0.5135135135135135,19.217255717255718,18,3300.0,0.2727272727272727,Uji pada periode tertentu; periksa pola waktu
+"Soft Pudding, Strawberry","Soft Pudding, Bubble Gum",0.36538461538461536,19.217255717255718,33,3300.0,0.2727272727272727,Uji pada periode tertentu; periksa pola waktu
+"Risoles, Mayo Smoked Beed Cheese","Risoles, Tuna Mayo",0.13087248322147652,1.8865026099925428,518,3492.3231850117095,0.2727272727272727,Uji pada periode tertentu; periksa pola waktu
+"Risoles, Tuna Mayo","Risoles, Mayo Smoked Beed Cheese",0.5777777777777777,1.8865026099925428,57,2961.3791143028125,0.2727272727272727,Uji pada periode tertentu; periksa pola waktu
+Banana Cake Chocochip Small,Kue Lapis Sagu/Pepe,0.19457013574660634,1.6606731761530522,178,2986.663971248877,0.2727272727272727,Uji pada periode tertentu; periksa pola waktu
+Kue Lapis Sagu/Pepe,Banana Cake Chocochip Small,0.18859649122807018,1.6606731761530522,185,3449.6677042801557,0.2727272727272727,Uji pada periode tertentu; periksa pola waktu
+Banana Cake Chocochip Small,"Risoles, Ragout Ayam Creamy",0.06787330316742081,1.7153434800493623,206,2969.7732997481107,0.2727272727272727,Uji pada periode tertentu; periksa pola waktu
+"Risoles, Ragout Ayam Creamy",Banana Cake Chocochip Small,0.19480519480519481,1.7153434800493623,62,3449.6677042801557,0.2727272727272727,Uji pada periode tertentu; periksa pola waktu
+"Bolu Karamel, Reguler/Potongan",Bolu Ketan Hitam (Small),0.1527777777777778,1.8239604635310156,122,3266.5327669902913,0.2727272727272727,Uji pada periode tertentu; periksa pola waktu
+Bolu Ketan Hitam (Small),"Bolu Karamel, Reguler/Potongan",0.13496932515337423,1.8239604635310156,141,2880.5607028753993,0.2727272727272727,Uji pada periode tertentu; periksa pola waktu
+Bolu Ketan Pandan,"Kue Lumpur, Pandan",0.20535714285714285,1.5733267716535433,89,2958.072708113804,0.2727272727272727,Uji pada periode tertentu; periksa pola waktu
+"Kue Lumpur, Pandan",Bolu Ketan Pandan,0.09055118110236221,1.5733267716535433,231,3025.144927536232,0.2727272727272727,Uji pada periode tertentu; periksa pola waktu
+Kue Lapis Sagu/Pepe,"Kue Lumpur, Pandan",0.19736842105263158,1.5121218400331538,183,2958.072708113804,0.2727272727272727,Prioritas rendah
+"Kue Lumpur, Pandan",Kue Lapis Sagu/Pepe,0.17716535433070865,1.5121218400331538,209,2986.663971248877,0.2727272727272727,Prioritas rendah
+Bolu Ketan Pandan,Kue Ku,0.13392857142857142,2.3064159292035398,97,2917.2034482758622,0.2727272727272727,Prioritas rendah
+Kue Ku,Bolu Ketan Pandan,0.13274336283185842,2.3064159292035398,98,3025.144927536232,0.2727272727272727,Prioritas rendah
+"Risoles, Ragout Ayam Creamy","Sosis Solo, Large (L)",0.3116883116883117,1.5316804407713498,53,2958.2752372735117,0.2727272727272727,Prioritas rendah
+"Sosis Solo, Large (L)","Risoles, Ragout Ayam Creamy",0.06060606060606061,1.5316804407713498,372,2969.7732997481107,0.2727272727272727,Prioritas rendah
+"Kue Lumpur, Pandan","Risoles, Ragout Ayam Creamy",0.07874015748031496,1.9899785254115963,234,2969.7732997481107,0.2727272727272727,Prioritas rendah
+"Risoles, Ragout Ayam Creamy","Kue Lumpur, Pandan",0.2597402597402597,1.9899785254115963,57,2958.072708113804,0.2727272727272727,Prioritas rendah
+Panada,"Risoles, Ragout Ayam Creamy",0.06267806267806268,1.584045584045584,329,2969.7732997481107,0.2727272727272727,Prioritas rendah
+"Risoles, Ragout Ayam Creamy",Panada,0.2857142857142857,1.584045584045584,55,2930.592149035263,0.2727272727272727,Prioritas rendah
+"Kue Lumpur, Ubi Kuning",Kue Putu Ayu,0.08455882352941177,1.5096465191581219,249,2883.8220551378445,0.2727272727272727,Prioritas rendah
+Kue Putu Ayu,"Kue Lumpur, Ubi Kuning",0.21100917431192662,1.5096465191581219,86,2969.3552380952383,0.2727272727272727,Prioritas rendah
+"Bolu Tape, Tape Slice","Kue Lumpur, Ubi Kuning",0.2625,1.878033088235294,59,2969.3552380952383,0.2727272727272727,Prioritas rendah
+"Kue Lumpur, Ubi Kuning","Bolu Tape, Tape Slice",0.07720588235294118,1.878033088235294,251,2850.8547008547007,0.2727272727272727,Prioritas rendah
+"Bolu Tape, Tape Slice","Sosis Solo, Large (L)",0.3375,1.6585227272727272,53,2958.2752372735117,0.2727272727272727,Prioritas rendah
+"Sosis Solo, Large (L)","Bolu Tape, Tape Slice",0.06818181818181818,1.6585227272727272,369,2850.8547008547007,0.2727272727272727,Prioritas rendah
+"Bolu Karamel, Reguler/Potongan",Martabak Telur Tahu,0.1597222222222222,1.5697951739618405,121,2491.659272404614,0.2727272727272727,Prioritas rendah
+Martabak Telur Tahu,"Bolu Karamel, Reguler/Potongan",0.11616161616161616,1.5697951739618405,175,2880.5607028753993,0.2727272727272727,Prioritas rendah
+Banana Cake Chocochip Small,"Risoles, Tuna Mayo",0.13122171945701358,1.8915367856544327,192,3492.3231850117095,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+"Risoles, Tuna Mayo",Banana Cake Chocochip Small,0.21481481481481482,1.8915367856544327,106,3449.6677042801557,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+"Arem-Arem, Ayam","Risoles, Tuna Mayo",0.12009803921568628,1.7311909949164852,359,3492.3231850117095,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+"Risoles, Tuna Mayo","Arem-Arem, Ayam",0.362962962962963,1.7311909949164852,86,2991.423276501112,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+"Risoles, Ragout Ayam Creamy","Risoles, Tuna Mayo",0.2987012987012987,4.305723905723906,54,3492.3231850117095,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+"Risoles, Tuna Mayo","Risoles, Ragout Ayam Creamy",0.17037037037037037,4.305723905723906,112,2969.7732997481107,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+Risol Tuna Mayo Pedas,"Risoles, Mayo Smoked Beed Cheese",0.5151515151515151,1.682021557860484,16,2961.3791143028125,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+"Risoles, Mayo Smoked Beed Cheese",Risol Tuna Mayo Pedas,0.028523489932885907,1.682021557860484,579,3500.0,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+Banana Cake Chocochip Small,"Bolu Karamel, Reguler/Potongan",0.11764705882352941,1.5898692810457515,195,2880.5607028753993,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+"Bolu Karamel, Reguler/Potongan",Banana Cake Chocochip Small,0.18055555555555555,1.5898692810457515,118,3449.6677042801557,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+Banana Cake Chocochip Small,"Bolu Tape, Tape Slice",0.06787330316742081,1.6510180995475112,206,2850.8547008547007,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+"Bolu Tape, Tape Slice",Banana Cake Chocochip Small,0.1875,1.6510180995475112,65,3449.6677042801557,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+Bolu Ketan Hitam (Small),Kue Lapis Sagu/Pepe,0.2147239263803681,1.8326875470885804,128,2986.663971248877,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+Kue Lapis Sagu/Pepe,Bolu Ketan Hitam (Small),0.15350877192982457,1.8326875470885804,193,3266.5327669902913,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+"Arem-Arem, Ayam","Risoles, Ragout Ayam Creamy",0.0661764705882353,1.6724598930481283,381,2969.7732997481107,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+"Risoles, Ragout Ayam Creamy","Arem-Arem, Ayam",0.35064935064935066,1.6724598930481283,50,2991.423276501112,0.18181818181818182,Uji pada periode tertentu; periksa pola waktu
+"Pastel, Istimewa",Tahu Bakso,0.09134615384615384,1.8138736263736264,189,2965.294964028777,0.18181818181818182,Prioritas rendah
+Tahu Bakso,"Pastel, Istimewa",0.19387755102040816,1.8138736263736264,79,2982.655452436195,0.18181818181818182,Prioritas rendah
+Bugis Mandi,Kue Lapis Sagu/Pepe,0.24761904761904763,2.113450292397661,79,2986.663971248877,0.18181818181818182,Prioritas rendah
+Kue Lapis Sagu/Pepe,Bugis Mandi,0.11403508771929824,2.113450292397661,202,2956.5637065637065,0.18181818181818182,Prioritas rendah
+"Kue Lumpur, Ubi Kuning","Risoles, Ragout Ayam Creamy",0.0661764705882353,1.6724598930481283,254,2969.7732997481107,0.18181818181818182,Prioritas rendah
+"Risoles, Ragout Ayam Creamy","Kue Lumpur, Ubi Kuning",0.23376623376623376,1.6724598930481283,59,2969.3552380952383,0.18181818181818182,Prioritas rendah
+Bugis Mandi,"Kue Lumpur, Pandan",0.20952380952380953,1.605249343832021,83,2958.072708113804,0.18181818181818182,Prioritas rendah
+"Kue Lumpur, Pandan",Bugis Mandi,0.08661417322834646,1.605249343832021,232,2956.5637065637065,0.18181818181818182,Prioritas rendah
+Kue Ku,Kue Lapis Sagu/Pepe,0.19469026548672566,1.6616984940226673,91,2986.663971248877,0.18181818181818182,Prioritas rendah
+Kue Lapis Sagu/Pepe,Kue Ku,0.09649122807017543,1.6616984940226673,206,2917.2034482758622,0.18181818181818182,Prioritas rendah
+"Bolu Karamel, Reguler/Potongan",Kue Lapis Sagu/Pepe,0.2013888888888889,1.7188718323586745,115,2986.663971248877,0.18181818181818182,Prioritas rendah
+Kue Lapis Sagu/Pepe,"Bolu Karamel, Reguler/Potongan",0.12719298245614036,1.7188718323586745,199,2880.5607028753993,0.18181818181818182,Prioritas rendah
+"Kue Lumpur, Pandan",Kue Putu Ayu,0.09055118110236221,1.6166293433504297,231,2883.8220551378445,0.18181818181818182,Prioritas rendah
+Kue Putu Ayu,"Kue Lumpur, Pandan",0.21100917431192662,1.6166293433504297,86,2958.072708113804,0.18181818181818182,Prioritas rendah
+"Bolu Tape, Tape Slice",Kue Lapis Sagu/Pepe,0.2375,2.027083333333333,61,2986.663971248877,0.18181818181818182,Prioritas rendah
+Kue Lapis Sagu/Pepe,"Bolu Tape, Tape Slice",0.08333333333333333,2.027083333333333,209,2850.8547008547007,0.18181818181818182,Prioritas rendah
+"Bolu Tape, Tape Slice","Kue Lumpur, Pandan",0.25,1.9153543307086613,60,2958.072708113804,0.18181818181818182,Prioritas rendah
+"Kue Lumpur, Pandan","Bolu Tape, Tape Slice",0.07874015748031496,1.9153543307086613,234,2850.8547008547007,0.18181818181818182,Prioritas rendah
+"Bolu Tape, Tape Slice",Bugis Mandi,0.2,3.7066666666666666,64,2956.5637065637065,0.18181818181818182,Prioritas rendah
+Bugis Mandi,"Bolu Tape, Tape Slice",0.1523809523809524,3.7066666666666666,89,2850.8547008547007,0.18181818181818182,Prioritas rendah
+Martabak Telur Tahu,Tahu Sosis,0.08080808080808081,2.7112504353883664,182,2499.7256637168143,0.18181818181818182,Prioritas rendah
+Tahu Sosis,Martabak Telur Tahu,0.27586206896551724,2.7112504353883664,42,2491.659272404614,0.18181818181818182,Prioritas rendah
+"Roti Pisang, Pisang Coklat","Roti Pisang, Pisang Keju",0.29411764705882354,13.959827833572453,36,4736.363636363636,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+"Roti Pisang, Pisang Keju","Roti Pisang, Pisang Coklat",0.36585365853658536,13.959827833572453,26,5404.347826086957,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+Bolu Ketan Hitam (Small),Lumpur Surga,0.12883435582822086,1.5572152574019738,142,5050.355731225296,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+Lumpur Surga,Bolu Ketan Hitam (Small),0.13043478260869565,1.5572152574019738,140,3266.5327669902913,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+Lumpur Surga,"Pastel, Istimewa",0.16149068322981366,1.5108695652173914,135,2982.655452436195,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+"Pastel, Istimewa",Lumpur Surga,0.125,1.5108695652173914,182,5050.355731225296,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+Risol Coklat Keju,"Risoles, Mayo Smoked Beed Cheese",0.5294117647058824,1.7285827082510856,16,2961.3791143028125,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+"Risoles, Mayo Smoked Beed Cheese",Risol Coklat Keju,0.030201342281879196,1.7285827082510856,578,4000.0,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+Bolu Ketan Hitam (Small),"Risoles, Tuna Mayo",0.11042944785276074,1.5918200408997956,145,3492.3231850117095,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+"Risoles, Tuna Mayo",Bolu Ketan Hitam (Small),0.13333333333333333,1.5918200408997956,117,3266.5327669902913,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+Panada,"Risoles, Tuna Mayo",0.1282051282051282,1.8480531813865146,306,3492.3231850117095,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+"Risoles, Tuna Mayo",Panada,0.3333333333333333,1.8480531813865146,90,2930.592149035263,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+Apem Gula Merah,Kue Putu Ayu,0.13846153846153847,2.471983062808751,112,2883.8220551378445,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+Kue Putu Ayu,Apem Gula Merah,0.1651376146788991,2.471983062808751,91,3121.590909090909,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+Kue Lapis Sagu/Pepe,"Risoles, Ragout Ayam Creamy",0.07017543859649122,1.773524720893142,212,2969.7732997481107,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+"Risoles, Ragout Ayam Creamy",Kue Lapis Sagu/Pepe,0.2077922077922078,1.773524720893142,61,2986.663971248877,0.09090909090909091,Uji pada periode tertentu; periksa pola waktu
+"Bolu Tape, Tape Slice","Lemper Ayam, Reguler",0.2125,1.7017489711934157,63,2986.5128543177325,0.09090909090909091,Prioritas rendah
+"Lemper Ayam, Reguler","Bolu Tape, Tape Slice",0.06995884773662552,1.7017489711934157,226,2850.8547008547007,0.09090909090909091,Prioritas rendah
+"Arem-Arem, Ayam",Tahu Sosis,0.04656862745098039,1.5624577417173766,389,2499.7256637168143,0.09090909090909091,Prioritas rendah
+Tahu Sosis,"Arem-Arem, Ayam",0.3275862068965517,1.5624577417173766,39,2991.423276501112,0.09090909090909091,Prioritas rendah
+Martabak Telur Tahu,"Risoles, Ragout Ayam Creamy",0.07575757575757576,1.9146005509641872,183,2969.7732997481107,0.09090909090909091,Prioritas rendah
+"Risoles, Ragout Ayam Creamy",Martabak Telur Tahu,0.19480519480519481,1.9146005509641872,62,2491.659272404614,0.09090909090909091,Prioritas rendah
+Lumpur Surga,"Risoles, Tuna Mayo",0.10559006211180125,1.522061191626409,144,3492.3231850117095,0.0,Uji pada periode tertentu; periksa pola waktu
+"Risoles, Tuna Mayo",Lumpur Surga,0.1259259259259259,1.522061191626409,118,5050.355731225296,0.0,Uji pada periode tertentu; periksa pola waktu
+Kue Lapis Sagu/Pepe,"Risoles, Tuna Mayo",0.12280701754385964,1.770240415854451,200,3492.3231850117095,0.0,Uji pada periode tertentu; periksa pola waktu
+"Risoles, Tuna Mayo",Kue Lapis Sagu/Pepe,0.2074074074074074,1.770240415854451,107,2986.663971248877,0.0,Uji pada periode tertentu; periksa pola waktu
+Bugis Mandi,"Kue Lumpur, Ubi Kuning",0.21904761904761905,1.567156862745098,82,2969.3552380952383,0.0,Prioritas rendah
+"Kue Lumpur, Ubi Kuning",Bugis Mandi,0.08455882352941177,1.567156862745098,249,2956.5637065637065,0.0,Prioritas rendah
+Bugis Mandi,Martabak Telur Tahu,0.1619047619047619,1.5912457912457914,88,2491.659272404614,0.0,Prioritas rendah
+Martabak Telur Tahu,Bugis Mandi,0.08585858585858586,1.5912457912457914,181,2956.5637065637065,0.0,Prioritas rendah

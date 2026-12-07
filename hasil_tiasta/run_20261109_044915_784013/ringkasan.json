@@ -1,0 +1,54 @@
+{
+  "periode_mulai": "2025-11-06",
+  "periode_akhir": "2026-11-06",
+  "baris_awal": 7765,
+  "struk_awal": 1993,
+  "baris_dipakai": 7451,
+  "struk_dipakai": 1946,
+  "produk_dipakai": 208,
+  "pendapatan_neto_cakupan": 262804550,
+  "kontribusi_setelah_hpp": 139610950.0,
+  "aov_cakupan": 135048.58684480988,
+  "proporsi_multijenis": 0.8499486125385406,
+  "rata_rata_jenis_per_struk": 3.81551901336074,
+  "pasangan_lolos": 68,
+  "pasangan_stabil": 5,
+  "bulan_stabilitas": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
+  ],
+  "hpp_status": "HPP disediakan dan dikonfirmasi pengguna telah dicrosscheck dengan manajemen.",
+  "config": {
+    "transaction_sheet": "sheet1",
+    "min_pair_count": 15,
+    "min_lift": 1.5,
+    "min_confidence": 0.0,
+    "monthly_min_pair_count": 3,
+    "monthly_min_baskets": 30,
+    "stability_threshold": 0.5,
+    "include_resale_drinks": false,
+    "include_resale_snacks": false,
+    "drop_exact_duplicates": false,
+    "discount_scenarios": [
+      0.0,
+      0.05,
+      0.1
+    ]
+  },
+  "python": "3.13.3",
+  "pandas": "2.3.3",
+  "numpy": "2.5.4",
+  "input_sha256": {
+    "riwayat_transaksi.xlsx": "8a1454b6882fab0710ff8d3136025a8de8643d14cecdc04280faf286894665d5",
+    "HPP_Tiasta_Kitchen.xlsx": "67098b1a22b9b06914eb63c6e71422776254c1b949082ef0d67a983876e7fb89"
+  }
+}
